@@ -1,0 +1,40 @@
+{
+  "notebook_reference": {
+    "accuracy": 0.8977079371434291,
+    "roc_auc": 0.9074050897678021,
+    "pr_auc": 0.8732694246222406,
+    "confusion_matrix": [
+      [
+        6801,
+        243
+      ],
+      [
+        779,
+        2168
+      ]
+    ]
+  },
+  "reproduced": {
+    "accuracy": 0.8977079371434291,
+    "roc_auc": 0.9074050897678021,
+    "pr_auc": 0.8732694246222406,
+    "confusion_matrix": [
+      [
+        6801,
+        243
+      ],
+      [
+        779,
+        2168
+      ]
+    ]
+  },
+  "metrics_match_notebook": true,
+  "saved_model_predictions_identical": true,
+  "app_features_equal_notebook_X_test": true,
+  "app_predictions_equal_notebook": true,
+  "rows_checked": 9991,
+  "notebook_file_sha256_before": "346985084b21f9df59216457f71530c173aed86565fd325f4d84956d37714210",
+  "notebook_file_sha256_after": "346985084b21f9df59216457f71530c173aed86565fd325f4d84956d37714210",
+  "notebook_unchanged": true
+}

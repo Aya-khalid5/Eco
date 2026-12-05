@@ -1,0 +1,7 @@
+streamlit>=1.40
+# Pinned to the versions the model was saved with (a pickled scikit-learn model must be loaded by the same version)
+scikit-learn==1.9.1
+pandas==3.0.6
+numpy==2.5.4
+joblib==1.6.0
+matplotlib>=3.8

@@ -1,0 +1,518 @@
+{
+  "feature_order": [
+    "Age",
+    "Gender",
+    "Country",
+    "City",
+    "Membership_Years",
+    "Login_Frequency",
+    "Session_Duration_Avg",
+    "Pages_Per_Session",
+    "Cart_Abandonment_Rate",
+    "Wishlist_Items",
+    "Total_Purchases",
+    "Average_Order_Value",
+    "Days_Since_Last_Purchase",
+    "Discount_Usage_Rate",
+    "Returns_Rate",
+    "Email_Open_Rate",
+    "Customer_Service_Calls",
+    "Product_Reviews_Written",
+    "Social_Media_Engagement_Score",
+    "Mobile_App_Usage",
+    "Payment_Method_Diversity",
+    "Lifetime_Value",
+    "Credit_Balance",
+    "Purchase_Frequency",
+    "Service_Contact_Rate"
+  ],
+  "raw_features": [
+    "Age",
+    "Gender",
+    "Country",
+    "City",
+    "Membership_Years",
+    "Login_Frequency",
+    "Session_Duration_Avg",
+    "Pages_Per_Session",
+    "Cart_Abandonment_Rate",
+    "Wishlist_Items",
+    "Total_Purchases",
+    "Average_Order_Value",
+    "Days_Since_Last_Purchase",
+    "Discount_Usage_Rate",
+    "Returns_Rate",
+    "Email_Open_Rate",
+    "Customer_Service_Calls",
+    "Product_Reviews_Written",
+    "Social_Media_Engagement_Score",
+    "Mobile_App_Usage",
+    "Payment_Method_Diversity",
+    "Lifetime_Value",
+    "Credit_Balance"
+  ],
+  "numeric_features": [
+    "Age",
+    "Membership_Years",
+    "Login_Frequency",
+    "Session_Duration_Avg",
+    "Pages_Per_Session",
+    "Cart_Abandonment_Rate",
+    "Wishlist_Items",
+    "Total_Purchases",
+    "Average_Order_Value",
+    "Days_Since_Last_Purchase",
+    "Discount_Usage_Rate",
+    "Returns_Rate",
+    "Email_Open_Rate",
+    "Customer_Service_Calls",
+    "Product_Reviews_Written",
+    "Social_Media_Engagement_Score",
+    "Mobile_App_Usage",
+    "Payment_Method_Diversity",
+    "Lifetime_Value",
+    "Credit_Balance",
+    "Purchase_Frequency",
+    "Service_Contact_Rate"
+  ],
+  "categorical_features": [
+    "Gender",
+    "Country",
+    "City"
+  ],
+  "ranges": {
+    "Age": {
+      "min": 5.0,
+      "max": 71.0,
+      "median": 37.0,
+      "is_integer": true
+    },
+    "Membership_Years": {
+      "min": 0.1,
+      "max": 7.9,
+      "median": 2.4,
+      "is_integer": false
+    },
+    "Login_Frequency": {
+      "min": 0.0,
+      "max": 33.0,
+      "median": 11.0,
+      "is_integer": false
+    },
+    "Session_Duration_Avg": {
+      "min": 1.0,
+      "max": 57.4,
+      "median": 26.3,
+      "is_integer": false
+    },
+    "Pages_Per_Session": {
+      "min": 1.0,
+      "max": 19.0,
+      "median": 8.4,
+      "is_integer": false
+    },
+    "Cart_Abandonment_Rate": {
+      "min": 13.2,
+      "max": 101.3203258760572,
+      "median": 58.1,
+      "is_integer": false
+    },
+    "Wishlist_Items": {
+      "min": 0.0,
+      "max": 12.0,
+      "median": 4.0,
+      "is_integer": false
+    },
+    "Total_Purchases": {
+      "min": 1.0,
+      "max": 30.0,
+      "median": 12.0,
+      "is_integer": false
+    },
+    "Average_Order_Value": {
+      "min": 26.38,
+      "max": 229.69,
+      "median": 111.77,
+      "is_integer": false
+    },
+    "Days_Since_Last_Purchase": {
+      "min": 0.0,
+      "max": 89.0,
+      "median": 19.0,
+      "is_integer": false
+    },
+    "Discount_Usage_Rate": {
+      "min": 0.5,
+      "max": 105.0,
+      "median": 40.2,
+      "is_integer": false
+    },
+    "Returns_Rate": {
+      "min": 0.0,
+      "max": 18.4,
+      "median": 5.2,
+      "is_integer": false
+    },
+    "Email_Open_Rate": {
+      "min": 0.0,
+      "max": 61.1,
+      "median": 19.7,
+      "is_integer": false
+    },
+    "Customer_Service_Calls": {
+      "min": 0.0,
+      "max": 11.0,
+      "median": 5.0,
+      "is_integer": false
+    },
+    "Product_Reviews_Written": {
+      "min": 0.0,
+      "max": 8.0,
+      "median": 2.0,
+      "is_integer": false
+    },
+    "Social_Media_Engagement_Score": {
+      "min": 0.0,
+      "max": 88.2,
+      "median": 27.6,
+      "is_integer": false
+    },
+    "Mobile_App_Usage": {
+      "min": 0.0,
+      "max": 44.8,
+      "median": 18.6,
+      "is_integer": false
+    },
+    "Payment_Method_Diversity": {
+      "min": 1.0,
+      "max": 4.0,
+      "median": 2.0,
+      "is_integer": false
+    },
+    "Lifetime_Value": {
+      "min": 47.04,
+      "max": 3492.97,
+      "median": 1210.3249999999998,
+      "is_integer": false
+    },
+    "Credit_Balance": {
+      "min": 0.0,
+      "max": 5397.0,
+      "median": 1886.0,
+      "is_integer": false
+    },
+    "Purchase_Frequency": {
+      "min": 0.13333333333333333,
+      "max": 298.99999999999994,
+      "median": 4.875,
+      "is_integer": false
+    },
+    "Service_Contact_Rate": {
+      "min": 0.0,
+      "max": 11.0,
+      "median": 0.44871794871794873,
+      "is_integer": false
+    }
+  },
+  "categories": {
+    "Gender": [
+      "Female",
+      "Male",
+      "Other"
+    ],
+    "Country": [
+      "Australia",
+      "Canada",
+      "France",
+      "Germany",
+      "India",
+      "Japan",
+      "UK",
+      "USA"
+    ],
+    "City": [
+      "Adelaide",
+      "Bangalore",
+      "Berlin",
+      "Birmingham",
+      "Brisbane",
+      "Calgary",
+      "Chennai",
+      "Chicago",
+      "Cologne",
+      "Delhi",
+      "Frankfurt",
+      "Glasgow",
+      "Hamburg",
+      "Houston",
+      "Hyderabad",
+      "Kyoto",
+      "Leeds",
+      "London",
+      "Los Angeles",
+      "Lyon",
+      "Manchester",
+      "Marseille",
+      "Melbourne",
+      "Montreal",
+      "Mumbai",
+      "Munich",
+      "Nagoya",
+      "New York",
+      "Nice",
+      "Osaka",
+      "Ottawa",
+      "Paris",
+      "Perth",
+      "Phoenix",
+      "Sydney",
+      "Tokyo",
+      "Toronto",
+      "Toulouse",
+      "Vancouver",
+      "Yokohama"
+    ]
+  },
+  "country_cities": {
+    "Australia": [
+      "Adelaide",
+      "Brisbane",
+      "Melbourne",
+      "Perth",
+      "Sydney"
+    ],
+    "Canada": [
+      "Calgary",
+      "Montreal",
+      "Ottawa",
+      "Toronto",
+      "Vancouver"
+    ],
+    "France": [
+      "Lyon",
+      "Marseille",
+      "Nice",
+      "Paris",
+      "Toulouse"
+    ],
+    "Germany": [
+      "Berlin",
+      "Cologne",
+      "Frankfurt",
+      "Hamburg",
+      "Munich"
+    ],
+    "India": [
+      "Bangalore",
+      "Chennai",
+      "Delhi",
+      "Hyderabad",
+      "Mumbai"
+    ],
+    "Japan": [
+      "Kyoto",
+      "Nagoya",
+      "Osaka",
+      "Tokyo",
+      "Yokohama"
+    ],
+    "UK": [
+      "Birmingham",
+      "Glasgow",
+      "Leeds",
+      "London",
+      "Manchester"
+    ],
+    "USA": [
+      "Chicago",
+      "Houston",
+      "Los Angeles",
+      "New York",
+      "Phoenix"
+    ]
+  },
+  "defaults": {
+    "Gender": "Female",
+    "Country": "USA",
+    "City": "Houston"
+  },
+  "importance_grouped": {
+    "Lifetime_Value": 0.11286834561180425,
+    "Cart_Abandonment_Rate": 0.08322791263498269,
+    "Customer_Service_Calls": 0.07973937266954632,
+    "Service_Contact_Rate": 0.0632602076903445,
+    "Age": 0.06197329853565088,
+    "Discount_Usage_Rate": 0.052835828228288834,
+    "Average_Order_Value": 0.04597242785176126,
+    "Total_Purchases": 0.04563495612148561,
+    "City": 0.045081805444086534,
+    "Email_Open_Rate": 0.04185439141988694,
+    "Session_Duration_Avg": 0.03992248424452097,
+    "Days_Since_Last_Purchase": 0.036792966742014904,
+    "Pages_Per_Session": 0.03336445491371705,
+    "Mobile_App_Usage": 0.03300319384156745,
+    "Social_Media_Engagement_Score": 0.027683531082316276,
+    "Returns_Rate": 0.026706734155352005,
+    "Purchase_Frequency": 0.025299096303034414,
+    "Credit_Balance": 0.024548930523595986,
+    "Wishlist_Items": 0.024313525023639097,
+    "Login_Frequency": 0.024037521370302076,
+    "Membership_Years": 0.020960721040008234,
+    "Country": 0.017684763846668616,
+    "Product_Reviews_Written": 0.01604870953563949,
+    "Payment_Method_Diversity": 0.008645577534763648,
+    "Gender": 0.00853924363502194
+  },
+  "metrics": {
+    "accuracy": 0.8977079371434291,
+    "roc_auc": 0.9074050897678021,
+    "pr_auc": 0.8732694246222406,
+    "confusion_matrix": [
+      [
+        6801,
+        243
+      ],
+      [
+        779,
+        2168
+      ]
+    ],
+    "report": {
+      "0.0": {
+        "precision": 0.8972295514511873,
+        "recall": 0.9655025553662692,
+        "f1-score": 0.9301148796498906,
+        "support": 7044.0
+      },
+      "1.0": {
+        "precision": 0.8992119452509332,
+        "recall": 0.7356633864947404,
+        "f1-score": 0.809257185516984,
+        "support": 2947.0
+      },
+      "accuracy": 0.8977079371434291,
+      "macro avg": {
+        "precision": 0.8982207483510602,
+        "recall": 0.8505829709305048,
+        "f1-score": 0.8696860325834372,
+        "support": 9991.0
+      },
+      "weighted avg": {
+        "precision": 0.8978142891679176,
+        "recall": 0.8977079371434291,
+        "f1-score": 0.8944660332271425,
+        "support": 9991.0
+      }
+    },
+    "n_train": 39960,
+    "n_test": 9991
+  },
+  "examples": {
+    "Loyal customer (low risk)": {
+      "Age": 31.0,
+      "Gender": "Female",
+      "Country": "France",
+      "City": "Nice",
+      "Membership_Years": 0.5,
+      "Login_Frequency": 11.0,
+      "Session_Duration_Avg": 38.6,
+      "Pages_Per_Session": 9.0,
+      "Cart_Abandonment_Rate": 42.8,
+      "Wishlist_Items": 4.0,
+      "Total_Purchases": 14.0,
+      "Average_Order_Value": 93.58,
+      "Days_Since_Last_Purchase": 36.0,
+      "Discount_Usage_Rate": 29.5,
+      "Returns_Rate": 2.1,
+      "Email_Open_Rate": 26.4,
+      "Customer_Service_Calls": 3.0,
+      "Product_Reviews_Written": 4.0,
+      "Social_Media_Engagement_Score": 41.3,
+      "Mobile_App_Usage": 14.4,
+      "Payment_Method_Diversity": 3.0,
+      "Lifetime_Value": 1207.5,
+      "Credit_Balance": 2590.0,
+      "_notebook_churn_probability": 0.04
+    },
+    "Typical customer": {
+      "Age": 43.0,
+      "Gender": "Male",
+      "Country": "France",
+      "City": "Lyon",
+      "Membership_Years": 0.2,
+      "Login_Frequency": 14.0,
+      "Session_Duration_Avg": 27.0,
+      "Pages_Per_Session": 11.2,
+      "Cart_Abandonment_Rate": 70.0,
+      "Wishlist_Items": 3.0,
+      "Total_Purchases": 14.0,
+      "Average_Order_Value": 105.515,
+      "Days_Since_Last_Purchase": 9.0,
+      "Discount_Usage_Rate": 32.9,
+      "Returns_Rate": 6.1,
+      "Email_Open_Rate": 16.3,
+      "Customer_Service_Calls": 3.0,
+      "Product_Reviews_Written": 6.0,
+      "Social_Media_Engagement_Score": 20.0,
+      "Mobile_App_Usage": 24.3,
+      "Payment_Method_Diversity": 3.0,
+      "Lifetime_Value": 3506.71,
+      "Credit_Balance": 2252.0,
+      "_notebook_churn_probability": 0.165
+    },
+    "At-risk customer (high risk)": {
+      "Age": 35.0,
+      "Gender": "Female",
+      "Country": "Germany",
+      "City": "Berlin",
+      "Membership_Years": 1.8,
+      "Login_Frequency": 1.0,
+      "Session_Duration_Avg": 6.6,
+      "Pages_Per_Session": 5.4,
+      "Cart_Abandonment_Rate": 78.4,
+      "Wishlist_Items": 1.0,
+      "Total_Purchases": 2.0,
+      "Average_Order_Value": 85.71,
+      "Days_Since_Last_Purchase": 5.0,
+      "Discount_Usage_Rate": 75.6,
+      "Returns_Rate": 6.0,
+      "Email_Open_Rate": 11.4,
+      "Customer_Service_Calls": 8.0,
+      "Product_Reviews_Written": 0.0,
+      "Social_Media_Engagement_Score": 5.4,
+      "Mobile_App_Usage": 9.1,
+      "Payment_Method_Diversity": 4.0,
+      "Lifetime_Value": 177.51,
+      "Credit_Balance": 1894.0,
+      "_notebook_churn_probability": 0.875
+    }
+  },
+  "versions": {
+    "python": "3.12.3",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4",
+    "joblib": "1.6.0"
+  },
+  "model_params": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": null,
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 200,
+    "n_jobs": -1,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  }
+}

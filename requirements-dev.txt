@@ -1,0 +1,4 @@
+# Only needed to re-run export_model.py (it executes the notebook's own import cell)
+-r requirements.txt
+seaborn
+imbalanced-learn
